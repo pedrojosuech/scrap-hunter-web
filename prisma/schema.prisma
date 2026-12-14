@@ -1,0 +1,30 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum LeadStatus {
+  NEW
+}
+
+model Lead {
+  id          String     @id @default(cuid())
+  fullName    String     @map("full_name") @db.VarChar(120)
+  email       String     @db.VarChar(160)
+  phone       String     @db.VarChar(40)
+  company     String?    @db.VarChar(120)
+  serviceType String     @map("service_type") @db.VarChar(60)
+  message     String     @db.Text
+  source      String     @default("landing_contact_form") @db.VarChar(60)
+  status      LeadStatus @default(NEW)
+  createdAt   DateTime   @default(now()) @map("created_at")
+  updatedAt   DateTime   @updatedAt @map("updated_at")
+
+  @@index([status, createdAt(sort: Desc)])
+  @@index([email])
+  @@map("leads")
+}
