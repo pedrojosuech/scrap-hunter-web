@@ -25,7 +25,7 @@ Arquitectura: **Monolito Modular** con Next.js (App Router), TypeScript estricto
 ## 3. Reglas de Identidad Visual y Activos
 - Referencia visual: `DESIGN.md` y proyecto aprobado en Google Stitch.
 - Paleta corporativa oficial extraída del logotipo (`#0B2545` navy primario, `#226BA8` acero, `#FF6B0F` naranja industrial, `#FCB207` ámbar/oro).
-- Tipografía principal: `Outfit` (títulos/display) + `Inter` o `Plus Jakarta Sans` (cuerpo), optimizadas vía `next/font/google`.
+- Tipografía principal: `Outfit` (títulos/display) + `Plus Jakarta Sans` (cuerpo), autoalojadas en `public/fonts/` y optimizadas vía `next/font/local`.
 - Uso de logotipo:
   - En encabezados, footer y fondos oscuros o neutros usar `LOGO_SHCA_FONDO_BLANCO` (silueta circular blanca con fondo exterior transparente) — **nunca** `LOGO_SHCA_SIN_FONDO` sobre fondos oscuros.
   - Para favicon/icono de pestaña usar `ISOTIPO_SHCA_SIN_FONDO`.

@@ -23,3 +23,7 @@
 ## ADR-006: Uso Correcto de Logotipo e Isotipo
 - **Decisión:** Usar la variante `LOGO_SHCA_FONDO_BLANCO` (silueta circular blanca con contorno exterior transparente) en navbar/footer oscuros, y `ISOTIPO_SHCA_SIN_FONDO` como favicon.
 - **Motivo:** Asegurar contraste y legibilidad de la marca sobre fondos azul marino `#0B2545`.
+
+## ADR-007: Fuentes Tipográficas Autoalojadas (`next/font/local`)
+- **Decisión:** Alojar las fuentes variables oficiales `Outfit` y `Plus Jakarta Sans` en `public/fonts/` y cargarlas mediante `next/font/local`.
+- **Motivo:** Elimina la dependencia de red hacia `fonts.googleapis.com` durante la compilación en Vercel/CI y evita el error conocido del loader de `next/font/google` (`loader.js:122`) en Next.js 15.5.x.

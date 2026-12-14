@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
-import { Outfit, Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import { SITE_CONFIG } from "@/config/site";
 import "./globals.css";
 
-const outfit = Outfit({
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
+const outfit = localFont({
+  src: "../../public/fonts/outfit-latin.woff2",
+  weight: "600 800",
   variable: "--font-outfit",
   display: "swap",
 });
 
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const plusJakarta = localFont({
+  src: "../../public/fonts/plus-jakarta-latin.woff2",
+  weight: "400 700",
   variable: "--font-plus-jakarta",
   display: "swap",
 });
